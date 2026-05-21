@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Elif Naz Atalay, Computer Science student at UC Irvine, researcher, developer, and cyber forensics intern."
+    />
+    <title>Elif Naz Atalay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Elif Naz Atalay home">
+        <span class="brand-mark">EA</span>
+        <span>Elif Naz Atalay</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbital orbital-one"></div>
+          <div class="orbital orbital-two"></div>
+          <div class="code-card">
+            <span>research_data |&gt;</span>
+            <span>group_by(context) |&gt;</span>
+            <span>summarise(impact = mean(outcome))</span>
+          </div>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">Computer Science at UC Irvine</p>
+          <h1 id="hero-title">Elif Naz Atalay</h1>
+          <p class="hero-text">
+            I build thoughtful software, study inclusive statistics education,
+            and explore the overlap between data, security, and human-centered
+            technology.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="assets/Elif-Naz-Atalay-Resume.pdf" target="_blank" rel="noreferrer">
+              Resume
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2 id="about-title">Curious about systems, data, and people.</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            I am a Computer Science student at the Donald Bren School of
+            Information and Computer Sciences at the University of California,
+            Irvine. My coursework spans data structures and algorithms,
+            object-oriented programming, computer architecture, software
+            engineering, discrete mathematics, probability and statistics, data
+            science, and calculus.
+          </p>
+          <p>
+            My recent work includes undergraduate research on culturally
+            relevant datasets in introductory statistics education, digital
+            forensics and cyber threat analysis, and full-stack application
+            development with Flask, SQLAlchemy, SQLite, Bootstrap, and
+            JavaScript.
+          </p>
+        </div>
+        <div class="skill-list" aria-label="Technical skills">
+          <span>Python</span>
+          <span>Java</span>
+          <span>C++</span>
+          <span>R</span>
+          <span>SQL</span>
+          <span>MIPS Assembly</span>
+          <span>Git</span>
+          <span>SQLite</span>
+          <span>Linux</span>
+        </div>
+      </section>
+
+      <section class="section muted" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">Research, security, and applied technical work.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div>
+              <h3>Undergraduate Research Assistant</h3>
+              <p class="meta">Multi-Institutional Statistics Education Research Project | Jan 2026 - Present</p>
+            </div>
+            <p>
+              Investigating how culturally relevant datasets affect student
+              learning, engagement, confidence, and sense of belonging in
+              introductory statistics education under Prof. Mine Dogucu at UC
+              Irvine.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <div>
+              <h3>Cyber Forensic Intern</h3>
+              <p class="meta">MyDisk Data Recovery | Nov 2025</p>
+            </div>
+            <p>
+              Assisted with data recovery and digital forensics work, analyzing
+              malware, breaches, and cyber threats while translating findings
+              for non-technical stakeholders.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <div>
+              <h3>Keeping Hospitals' Data Secure</h3>
+              <p class="meta">Istanbul University, Cerrahpasa Hospital | Mar - Aug 2023</p>
+            </div>
+            <p>
+              Supported forensic investigations, vulnerability assessment,
+              incident response, and security log analysis to identify suspicious
+              activity and strengthen cyber defense practices.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Selected technical projects.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="project-tag">MIPS Assembly</p>
+            <h3>K-Nearest Neighbors Classifier</h3>
+            <p>
+              Implemented KNN classification using Euclidean distance,
+              majority-vote prediction logic, merge sort, and structured
+              memory/register management.
+            </p>
+          </article>
+          <article class="project-card">
+            <p class="project-tag">C++</p>
+            <h3>Custom String ADT</h3>
+            <p>
+              Built a custom String abstract data type with dynamic memory
+              allocation, operator overloading, deep copy semantics, and search
+              operations.
+            </p>
+          </article>
+          <article class="project-card">
+            <p class="project-tag">Flask + SQLite</p>
+            <h3>LookBook</h3>
+            <p>
+              Engineered a full-stack social discovery platform for makeup
+              products with relational schemas, RESTful CRUD routes, Bootstrap,
+              and JavaScript.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section muted" id="activities" aria-labelledby="activities-title">
+        <div class="section-heading">
+          <p class="eyebrow">Activities</p>
+          <h2 id="activities-title">Community and leadership.</h2>
+        </div>
+        <div class="activity-list">
+          <span>Turkish Student Association Global</span>
+          <span>UROP Fellow</span>
+          <span>AI Club Marketing Chair</span>
+          <span>WICS Mentor</span>
+          <span>FRC Robotics Club</span>
+          <span>Harvard Alumni Global Women's Empowerment Essay Contest Winner</span>
+          <span>Bosphorus Regional Finalist Award</span>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Let's connect.</h2>
+        <p>
+          I am always happy to talk about research, software projects,
+          cybersecurity, and student communities.
+        </p>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:eatalay@uci.edu">eatalay@uci.edu</a>
+          <a class="button secondary" href="assets/Elif-Naz-Atalay-Resume.pdf" target="_blank" rel="noreferrer">
+            Download Resume
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Copyright © <span id="year"></span> Elif Naz Atalay. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
